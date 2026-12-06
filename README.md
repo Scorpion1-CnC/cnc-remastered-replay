@@ -2,7 +2,7 @@
 
 How a Remastered `.Replay` file works, and TypeScript code that reads one: the match header, both players, every unit and building over the whole match, production and build orders, every click and key, the score screen, and the logic that turns all of it into a replay you can play back.
 
-This is the decoder behind a fan-made replay viewer and ladder site for Tiberian Dawn, inspired by [cwal.gg](https://cwal.gg) for StarCraft. It is not affiliated with EA. No game data is included.
+This is the decoder behind a fan-made replay viewer and ladder site for Tiberian Dawn, inspired by [cwal.gg](https://cwal.gg) for StarCraft, and behind [TD-RA Observer Overlay](https://github.com/Scorpion1-CnC/TD-RA_OVERLAY), a tournament stats overlay for Remastered replays and observer games. It is not affiliated with EA. No game data is included.
 
 ---
 

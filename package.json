@@ -4,7 +4,7 @@
   "description": "Decoder for Command & Conquer Remastered (Tiberian Dawn) .Replay files: header, players, every unit and building over time, production and build orders, player inputs, score screen.",
   "license": "MIT",
   "type": "module",
-  "files": ["src", "examples", "docs", "bali and nobo readme.md", "LICENSE"],
+  "files": ["src", "examples", "docs", "README.md", "LICENSE"],
   "scripts": {
     "typecheck": "tsc --noEmit",
     "example": "tsx examples/summary.ts"
